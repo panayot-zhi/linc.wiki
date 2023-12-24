@@ -2,5 +2,5 @@
 
 Текстовете, постъпили в редакцията на списанието, подлежат на двойно анонимно рецензиране от двама независими рецензенти – експерти в съответната научна област. Публикуването в „Език, интерпретация, концепции“ е безплатно за авторите и за институциите, към които те принадлежат. Достъпът до онлайн формата на изданието е свободен, безплатен и до целия текстови обем. 
 
-[About_Списание_ФФ-Ф_ENG_ED_JRM.doc](https://github.com/panayot-zhi/linc/raw/2-design/backups/resources/BG/About%20%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5.doc)  
-[About_списание.doc](https://github.com/panayot-zhi/linc/raw/2-design/backups/resources/EN/About%20%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A4%D0%A4-%D0%A4_ENG_ED_JRM.doc)
+[About_Списание_ФФ-Ф_ENG_ED_JRM.doc](https://github.com/panayot-zhi/linc/raw/master/backups/resources/BG/About%20%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5.doc)  
+[About_списание.doc](https://github.com/panayot-zhi/linc/raw/master/backups/resources/EN/About%20%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A4%D0%A4-%D0%A4_ENG_ED_JRM.doc)
