@@ -39,5 +39,5 @@ Prof. HÜSEYİN MEVSİM | AVESİS (ankara.edu.tr)
 Технически сътрудници: гл. ас. д-р Ваня Георгиева
 
 
-[Editor_ЕКИП_НА_СПИСАНИЕТО.doc](uploads/bc4368eccfb5cab262b986d114e07562/Editor_ЕКИП_НА_СПИСАНИЕТО.doc)  
-[Editor_Списание_ФФ-Ф_РЕД._ЕКИП_ENG_ED.doc](uploads/ffdd7dc800f40c8533d793371143a194/Editor_Списание_ФФ-Ф_РЕД._ЕКИП_ENG_ED.doc)
+[Editor_ЕКИП_НА_СПИСАНИЕТО.doc](https://github.com/panayot-zhi/linc/raw/master/backups/resources/BG/Editor%20%D0%95%D0%9A%D0%98%D0%9F%20%D0%9D%D0%90%20%D0%A1%D0%9F%D0%98%D0%A1%D0%90%D0%9D%D0%98%D0%95%D0%A2%D0%9E.doc)  
+[Editor_Списание_ФФ-Ф_РЕД._ЕКИП_ENG_ED.doc](https://github.com/panayot-zhi/linc/raw/master/backups/resources/EN/Editor%20%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A4%D0%A4-%D0%A4%20%D0%A0%D0%95%D0%94.%20%D0%95%D0%9A%D0%98%D0%9F_ENG_ED.doc)
