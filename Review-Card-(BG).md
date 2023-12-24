@@ -1,0 +1,1 @@
+[Review_Рецензентска_карта_Сп._ФФ_на_ПУ.doc](https://github.com/panayot-zhi/linc/raw/master/backups/resources/BG/Review%20%D0%A0%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%BF.%20%D0%A4%D0%A4%20%D0%BD%D0%B0%20%D0%9F%D0%A3.doc)
